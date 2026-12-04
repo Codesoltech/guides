@@ -25,6 +25,7 @@ Guides are organized under the same service categories as codesoltech.com, so ev
 - [Custom Web App vs Off-the-Shelf Software: How a Small Business Decides](custom-web-app-vs-off-the-shelf-software.md)
 - [Customer Portals: What Clients Should See and Do on Their Own](customer-portals-what-clients-should-see-and-do-on-their-own.md)
 - [Internal Tools: Replacing Spreadsheets With One Simple App](internal-tools-replacing-spreadsheets-with-one-simple-app.md)
+- [Booking Systems That Fit How a Business Actually Works](booking-systems-that-fit-how-a-business-actually-works.md)
 
 ### CRM Development
 
