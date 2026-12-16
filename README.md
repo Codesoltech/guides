@@ -12,6 +12,7 @@ Guides are organized under the same service categories as codesoltech.com, so ev
 - [Lead Follow-Up Automation: How Small Teams Stop Losing Enquiries After First Contact](lead-follow-up-automation-small-teams-stop-losing-enquiries.md)
 - [Invoice Chasing Without Awkward Phone Calls: A Payment Reminder Workflow](invoice-chasing-without-awkward-phone-calls-payment-reminder-workflow.md)
 - [New Customer Onboarding Checklist Automation](new-customer-onboarding-checklist-automation.md)
+- [Internal Handoff Workflow: From Sale to Delivery Without Dropped Tasks](internal-handoff-workflow-from-sale-to-delivery-without-dropped-tasks.md)
 
 ### Web Design
 
