@@ -20,6 +20,7 @@ Guides are organized under the same service categories as codesoltech.com, so ev
 - [Service Pages That Convert: Structure, Proof, and a Clear Next Step](service-pages-that-convert-structure-proof-clear-next-step.md)
 - [Contact and Quote Forms That People Actually Finish](contact-and-quote-forms-that-people-actually-finish.md)
 - [Mobile-First Design for Customers Searching on the Road](mobile-first-design-customers-searching-on-the-road.md)
+- [Website Speed: Why a Slow Site Loses Calls Before Anyone Reads It](website-speed-why-a-slow-site-loses-calls-before-anyone-reads-it.md)
 
 ### Development
 
