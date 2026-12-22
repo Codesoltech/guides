@@ -28,6 +28,7 @@ Guides are organized under the same service categories as codesoltech.com, so ev
 - [Customer Portals: What Clients Should See and Do on Their Own](customer-portals-what-clients-should-see-and-do-on-their-own.md)
 - [Internal Tools: Replacing Spreadsheets With One Simple App](internal-tools-replacing-spreadsheets-with-one-simple-app.md)
 - [Booking Systems That Fit How a Business Actually Works](booking-systems-that-fit-how-a-business-actually-works.md)
+- [Payment Flows: Deposits, Partial Payments, and Invoicing in One Place](payment-flows-deposits-partial-payments-and-invoicing-in-one-place.md)
 
 ### CRM Development
 
