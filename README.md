@@ -36,6 +36,7 @@ Guides are organized under the same service categories as codesoltech.com, so ev
 - [Follow-Up Sequences That Do Not Feel Like Spam](follow-up-sequences-that-do-not-feel-like-spam.md)
 - [Keeping Customer History in One Timeline](keeping-customer-history-in-one-timeline.md)
 - [Custom Fields: Capturing the Details That Matter in Your Trade](custom-fields-capturing-details-that-matter-in-your-trade.md)
+- [CRM for Repeat Business: Service History and Rebooking Triggers](crm-for-repeat-business-service-history-and-rebooking-triggers.md)
 
 ### Cloud Infrastructure
 - [Cloud Setup for a Small Business: What You Actually Need First](cloud-setup-small-business-what-you-actually-need-first.md)
