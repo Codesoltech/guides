@@ -43,6 +43,7 @@ Guides are organized under the same service categories as codesoltech.com, so ev
 - [Moving Files and Tools to the Cloud Without Downtime](moving-files-and-tools-to-the-cloud-without-downtime.md)
 - [Google Workspace vs Microsoft 365 for Local Teams, Compared Practically](google-workspace-vs-microsoft-365-local-teams-compared-practically.md)
 - [Backups That Actually Restore: Testing, Not Just Paying](backups-that-actually-restore-testing-not-just-paying.md)
+- [Access Control: Who Can Open What, and What Happens When Staff Leave](access-control-who-can-open-what-and-what-happens-when-staff-leave.md)
 
 ### Ecommerce
 
