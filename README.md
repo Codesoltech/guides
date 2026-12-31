@@ -51,5 +51,6 @@ Guides are organized under the same service categories as codesoltech.com, so ev
 - [Product Pages That Sell: Photos, Descriptions, and Trust](product-pages-that-sell-photos-descriptions-and-trust.md)
 - [Shipping and Delivery Options Customers Actually Want](shipping-and-delivery-options-customers-actually-want.md)
 - [Upsells and Bundles That Help, Not Push](upsells-and-bundles-that-help-not-push.md)
+- [Seasonal Sales: Preparing a Store for a Peak Week](seasonal-sales-preparing-a-store-for-a-peak-week.md)
 
 More guides are added regularly. For custom software, CRM, and automation work, visit [CodeSol Technologies](https://www.codesoltech.com/).
